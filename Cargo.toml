@@ -1,0 +1,13 @@
+[package]
+name = "ipv4-visualiser"
+version = "0.1.0"
+edition = "2024"
+description = "See how the binary and dotted decimal forms of an IPv4 address relate"
+license = "Unlicense"
+
+[dependencies]
+eframe = "0.38"
+
+[profile.release]
+strip = true
+lto = true
